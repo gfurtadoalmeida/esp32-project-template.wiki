@@ -1,6 +1,6 @@
 * [Home](Home)
 * [How to Use](How-to-Use)
-* [Automated Build](Automated-Build)
+* [Build Pipeline](Build-Pipeline)
 * [Building](Building)
 * [Debugging](Debugging)
 * [Testing](Testing)
