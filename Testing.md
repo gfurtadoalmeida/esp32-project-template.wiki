@@ -14,6 +14,6 @@ All commands must be run on the test runner folder.
 Change the COM port to the one you're using.  
 
 1. Build the test project: `idf.py build`
-2. Flash the test project: `idf.py flash -p COM4`
-3. Monitor the test run: `idf.py monitor -p COM4`
+2. Flash the test project: `idf.py flash -p COM3`
+3. Monitor the test run: `idf.py monitor -p COM3`
 
